@@ -1,0 +1,42 @@
+{
+    "profile": {
+        "github": "",
+        "resume": "",
+        "email": ""
+    },
+    "records": [
+        {
+            "id": "R-001",
+            "organization": "Open-source project (withheld)",
+            "title": "Confirmed vulnerability \u2014 details withheld",
+            "severity": "Medium",
+            "status": "Confirmed",
+            "reward": "Not disclosed",
+            "recognition": false,
+            "evidenceUrl": "",
+            "amount": ""
+        },
+        {
+            "id": "R-002",
+            "organization": "Private disclosure",
+            "title": "Previously reported finding",
+            "severity": "Unassessed",
+            "status": "Duplicate",
+            "reward": "Not disclosed",
+            "recognition": false,
+            "evidenceUrl": "",
+            "amount": ""
+        },
+        {
+            "id": "R-003",
+            "organization": "Private disclosure",
+            "title": "Report acknowledged; assessment pending",
+            "severity": "Unassessed",
+            "status": "Pending",
+            "reward": "Not disclosed",
+            "recognition": false,
+            "evidenceUrl": "",
+            "amount": ""
+        }
+    ]
+}
