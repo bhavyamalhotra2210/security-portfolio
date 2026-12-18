@@ -32,24 +32,12 @@
     {
       "id": "R-003",
       "organization": "NEXO",
-      "title": "Report acknowledged; assessment pending",
-      "severity": "Unassessed",
-      "status": "Pending",
+      "title": "Technical details remain private per program policy",
+      "severity": "Medium",
+      "status": "Confirmed",
       "reward": "Not disclosed",
-      "recognition": false,
-      "evidenceUrl": "",
-      "amount": "",
-      "date": ""
-    },
-    {
-      "id": "R-004",
-      "organization": "strise.ai",
-      "title": "Report acknowledgement pending",
-      "severity": "Unassessed",
-      "status": "Pending",
-      "reward": "Not disclosed",
-      "recognition": false,
-      "evidenceUrl": "",
+      "recognition": true,
+      "evidenceUrl": "https://nexo.wiki.br/en/security",
       "amount": "",
       "date": ""
     },
@@ -86,6 +74,18 @@
       "reward": "Not disclosed",
       "recognition": true,
       "evidenceUrl": "https://github.com/PHPantom-dev/phpantom_lsp/issues/593",
+      "amount": "",
+      "date": ""
+    },
+    {
+      "id": "R-008",
+      "organization": "netcarver/textile",
+      "title": "Quadratic backtracking in note reference link tag handling",
+      "severity": "Medium",
+      "status": "Confirmed",
+      "reward": "Unpaid",
+      "recognition": true,
+      "evidenceUrl": "https://github.com/textile/php-textile/security/advisories/GHSA-8cx9-2gr4-3qcj#event-1692177",
       "amount": "",
       "date": ""
     }
