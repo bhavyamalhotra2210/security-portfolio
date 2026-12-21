@@ -88,6 +88,138 @@
       "evidenceUrl": "https://github.com/textile/php-textile/security/advisories/GHSA-8cx9-2gr4-3qcj#event-1692177",
       "amount": "",
       "date": ""
+    },
+    {
+      "id": "R-004",
+      "organization": "salesfire",
+      "title": "SSRF via image",
+      "severity": "High",
+      "status": "Pending",
+      "reward": "Not disclosed",
+      "recognition": false,
+      "evidenceUrl": "",
+      "amount": "",
+      "date": ""
+    },
+    {
+      "id": "R-009",
+      "organization": "salesfire",
+      "title": "accepts an unauthenticated `multipart/form-data` POST with an `imageUrl` field",
+      "severity": "High",
+      "status": "Pending",
+      "reward": "Not disclosed",
+      "recognition": false,
+      "evidenceUrl": "",
+      "amount": "",
+      "date": ""
+    },
+    {
+      "id": "R-010",
+      "organization": "solspace/craft-freeform",
+      "title": "Missing Authorization in Surveys ExportController (`actionImages`/`actionPdf`) Allows Any CP User to Bypass Freeform Permissions and Write Attacker-Controlled Files into the Webroot",
+      "severity": "Medium",
+      "status": "Confirmed",
+      "reward": "Not disclosed",
+      "recognition": false,
+      "evidenceUrl": "",
+      "amount": "",
+      "date": ""
+    },
+    {
+      "id": "R-011",
+      "organization": "Microsoft",
+      "title": "In triage",
+      "severity": "High",
+      "status": "Pending",
+      "reward": "Not disclosed",
+      "recognition": false,
+      "evidenceUrl": "",
+      "amount": "",
+      "date": ""
+    },
+    {
+      "id": "R-012",
+      "organization": "Tata Play",
+      "title": "In triage",
+      "severity": "High",
+      "status": "Pending",
+      "reward": "Not disclosed",
+      "recognition": false,
+      "evidenceUrl": "",
+      "amount": "",
+      "date": ""
+    },
+    {
+      "id": "R-013",
+      "organization": "Tata Play",
+      "title": "In triage",
+      "severity": "Medium",
+      "status": "Pending",
+      "reward": "Not disclosed",
+      "recognition": false,
+      "evidenceUrl": "",
+      "amount": "",
+      "date": ""
+    },
+    {
+      "id": "R-014",
+      "organization": "rolly.io",
+      "title": "In Triage",
+      "severity": "High",
+      "status": "Pending",
+      "reward": "Not disclosed",
+      "recognition": false,
+      "evidenceUrl": "",
+      "amount": "",
+      "date": ""
+    },
+    {
+      "id": "R-015",
+      "organization": "asaduzzamanbheramara-prog/shopnoltd",
+      "title": "InTriage",
+      "severity": "Unassessed",
+      "status": "Pending",
+      "reward": "Not disclosed",
+      "recognition": false,
+      "evidenceUrl": "",
+      "amount": "",
+      "date": ""
+    },
+    {
+      "id": "R-016",
+      "organization": "Alaan",
+      "title": "Unauthenticated Targeted Password Reset OTP Lockout and Missing Server-Side CAPTCHA Validation",
+      "severity": "Unassessed",
+      "status": "Duplicate",
+      "reward": "Not disclosed",
+      "recognition": false,
+      "evidenceUrl": "",
+      "amount": "",
+      "date": ""
+    },
+    {
+      "id": "R-017",
+      "organization": "Mode.io",
+      "title": "Unity SDK leaks the user's OAuth bearer token and the game API key",
+      "severity": "Unassessed",
+      "status": "Duplicate",
+      "reward": "Not disclosed",
+      "recognition": false,
+      "evidenceUrl": "",
+      "amount": "",
+      "date": ""
+    },
+    {
+      "id": "R-018",
+      "organization": "Positive technologies",
+      "title": "HTML Injection in Transactional Email Templates",
+      "severity": "Unassessed",
+      "status": "Pending",
+      "reward": "Not disclosed",
+      "recognition": false,
+      "evidenceUrl": "",
+      "amount": "",
+      "date": ""
     }
   ]
 }
